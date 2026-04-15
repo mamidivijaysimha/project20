@@ -1,0 +1,9 @@
+.fireworks-canvas {
+  position: fixed;
+  inset: 0;
+
+  z-index: 2; /* below text */
+  pointer-events: none;
+
+  background: transparent;
+}

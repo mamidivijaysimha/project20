@@ -1,0 +1,8 @@
+.paper {
+  position: fixed;
+  width: 6px;
+  height: 12px;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 9999;
+}

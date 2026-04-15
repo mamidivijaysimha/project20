@@ -1,0 +1,214 @@
+/* 🎬 scene */
+.cake-scene {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 5;
+}
+
+/* 🎂 cake wrapper */
+.cake {
+  position: relative;
+  width: 260px;
+  height: 260px;
+}
+
+/* 🎂 layers */
+.layer {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 20px;
+
+  background: linear-gradient(to bottom, #ff9eb5, #ff4d6d);
+
+  box-shadow:
+    inset 0 -8px rgba(0,0,0,0.2),
+    0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* 🔻 bottom */
+.bottom {
+  width: 260px;
+  height: 100px;
+  bottom: 0;
+}
+
+/* 🔻 middle */
+.middle {
+  width: 190px;
+  height: 80px;
+  bottom: 90px;
+}
+
+/* 🔻 top */
+.top {
+  width: 130px;
+  height: 60px;
+  bottom: 160px;
+}
+
+/* 🍦 creams */
+.cream {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, white, #eee);
+}
+
+/* cream positions */
+.c1 {
+  width: 260px;
+  height: 25px;
+  bottom: 95px;
+}
+
+.c2 {
+  width: 190px;
+  height: 25px;
+  bottom: 165px;
+}
+
+.c3 {
+  width: 130px;
+  height: 25px;
+  bottom: 225px;
+}
+
+/* 🕯️ candle */
+.candle {
+  position: absolute;
+  left: 50%;
+  bottom: 250px;
+  transform: translateX(-50%);
+
+  width: 12px;
+  height: 55px;
+
+  background: repeating-linear-gradient(
+    45deg,
+    #fff,
+    #fff 5px,
+    #ff4d6d 5px,
+    #ff4d6d 10px
+  );
+
+  border-radius: 5px;
+}
+
+/* 🔥 flame */
+.flame {
+  width: 18px;
+  height: 28px;
+
+  background: radial-gradient(circle, #fff, yellow, orange);
+  border-radius: 50%;
+
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+
+  animation: flicker 0.2s infinite;
+}
+
+@keyframes flicker {
+  0% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.2); }
+  100% { transform: translateX(-50%) scale(1); }
+}
+
+/* 💨 smoke */
+.smoke {
+  width: 10px;
+  height: 40px;
+  background: rgba(200,200,200,0.4);
+
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+  animation: smokeUp 2s ease forwards;
+}
+
+@keyframes smokeUp {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -80px) scale(2);
+  }
+}
+
+/* 💖 text */
+.birthday-text {
+  margin-top: 30px;
+  font-size: 2rem;
+
+  color: white;
+  text-shadow:
+    0 0 10px pink,
+    0 0 20px hotpink;
+
+  animation: fadeIn 1s ease forwards;
+}
+
+/* 💕 button */
+.next-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+
+  border: none;
+  border-radius: 25px;
+
+  background: linear-gradient(45deg, pink, hotpink);
+  color: white;
+
+  font-size: 1rem;
+  cursor: pointer;
+
+  box-shadow: 0 0 15px rgba(255,105,180,0.7);
+  transition: 0.3s;
+}
+
+.next-btn:hover {
+  transform: scale(1.1);
+}
+
+/* ✨ fade */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.instruction {
+  margin-top: 20px;   /* 👈 space below cake */
+  text-align: center;
+
+  color: white;
+  font-size: 1.2rem;
+
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.6),
+    0 0 20px rgba(255,182,193,0.6);
+
+  animation: floatText 2s ease-in-out infinite;
+}
+/* 💫 floating effect */
+@keyframes floatText {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+

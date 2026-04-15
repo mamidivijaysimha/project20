@@ -1,0 +1,43 @@
+.heart {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  transform: rotate(45deg);
+  pointer-events: none;
+  z-index: 999;
+  animation: floatUp 2s ease-out forwards;
+}
+
+/* heart shape */
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -7px;
+  left: 0;
+}
+
+.heart::after {
+  left: -7px;
+  top: 0;
+}
+
+/* floating animation */
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) rotate(45deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-20px, -80px) scale(1.5) rotate(45deg);
+  }
+}

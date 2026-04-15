@@ -1,0 +1,36 @@
+.stars-container {
+  position: fixed;
+  inset: 0;
+  z-index: 10; /* 🔥 ABOVE EVERYTHING */
+  pointer-events: none;
+}
+
+/* ⭐ STAR STYLE */
+.star {
+  position: absolute;
+
+  /* ⚪ force white color */
+  color: white;
+  filter: brightness(2) contrast(1.5);
+
+  /* glow */
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 20px white;
+
+  /* ✨ blink */
+  animation: twinkle ease-in-out infinite;
+}
+
+/* ✨ BLINK */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
